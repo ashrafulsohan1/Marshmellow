@@ -1,5 +1,5 @@
 # Marshmellow
-
+### Wanted to build something similar to OpenSky - The open source alternative to OpenAI's Skydive
 A hands-free, voice-controlled Windows desktop agent: say what you want,
 watch it happen on screen, hear the result spoken back. Not a chat window —
 an ambient assistant that lives in the tray, wears a marshmallow mascot, and
